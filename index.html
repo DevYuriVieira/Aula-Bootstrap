@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diário de Viagens: Europa</title>
+
+    <link rel="stylesheet" type="text/css" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="style.css/styles.css">
+    <link rel="icon" href="img/favicon.png" type="image/png">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbarSupportedContent" data-bs-offset="70">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark" id="menu-principal">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <img src="img/favicon.png" alt="Logo do Site" height="50" class="me-2">
+                <span class="fw-bold">Meu Diário de Viagens</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#quemsomos">Quem Somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#lugares">Ver Destinos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO COM IMAGEM DE FUNDO -->
+    <section id="home" class="hero-section d-flex justify-content-center align-items-center text-white">
+        <div class="container text-center">
+            <h1 class="display-3 fw-bold">Meu Diário de Viagens</h1>
+            <p class="lead mt-3">Explorando as maravilhas da Europa, uma aventura de cada vez.</p>
+        </div>
+    </section>
+
+    <section id="quemsomos" class="text-center secao-azul py-5">
+        <div class="container">
+            <h3>Quem Somos</h3>
+            <img src="img/quemsomos.png" class="rounded-circle my-4" alt="Foto do autor do blog" width="200" height="200">
+            <p class="lead">
+                "Bem-vindo(a)! Este é um diário pessoal onde registro minhas experiências, fotos e dicas de roteiros de viagem pela Europa. O objetivo é simples: documentar momentos inesquecíveis e, quem sabe, ajudar e inspirar outros apaixonados por viagens a planejarem suas próprias aventuras. Fique à vontade para explorar!"
+            </p>
+        </div>
+    </section>
+
+    <section id="lugares" class="text-center py-5">
+        <div class="container">
+            <h3>Lugares Inesquecíveis</h3>
+            <div class="row mt-4">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="img/santorini.jpg" class="card-img-top" alt="Santorini">
+                        <div class="card-body">
+                            <h5 class="card-title">Santorini, Grécia</h5>
+                            <p class="card-text">As icônicas casas brancas e o mar azul profundo criam uma das paisagens mais famosas do mundo.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="img/manarola.jpg" class="card-img-top" alt="Manarola">
+                        <div class="card-body">
+                            <h5 class="card-title">Manarola, Itália</h5>
+                            <p class="card-text">Uma das cinco vilas de Cinque Terre, com suas casas coloridas empilhadas no penhasco.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="img/dubrovnik.jpg" class="card-img-top" alt="Dubrovnik">
+                        <div class="card-body">
+                            <h5 class="card-title">Dubrovnik, Croácia</h5>
+                            <p class="card-text">A "Pérola do Adriático", famosa por suas muralhas medievais e cenários de Game of Thrones.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="secao-azul py-5">
+        <div class="container">
+            <h3 class="text-center">Entre em Contato</h3>
+            <div class="row align-items-center mt-4">
+                <div class="col-lg-6">
+                    <img src="img/contato.png" class="img-fluid rounded" alt="Mapa de viagem">
+                </div>
+                <div class="col-lg-6">
+                    <div id="form-alert"></div>
+                    <form id="contact-form">
+                        <div class="mb-3">
+                            <label for="nome" class="form-label">Nome:</label>
+                            <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email:</label>
+                            <input type="email" class="form-control" id="email" placeholder="Digite seu email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label">Mensagem:</label>
+                            <textarea class="form-control" id="mensagem" rows="3" placeholder="Digite sua mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   </section>
+
+        <footer class="text-center bg-dark text-white p-4">
+            <p>&copy; 2025 Meu Diário de Viagem. Todos os direitos reservados.</p>
+        </footer>
+
+        <audio id="background-music" src="music/musica.mp3" loop></audio>
+
+        <div class="music-toggle-btn" id="music-toggle">
+            <svg id="play-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-play-fill" viewBox="0 0 16 16">
+                <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"/>
+            </svg>
+            <svg id="pause-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-pause-fill d-none" viewBox="0 0 16 16">
+                <path d="M5.5 3.5A1.5 1.5 0 0 1 7 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5zm5 0A1.5 1.5 0 0 1 12 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5z"/>
+            </svg>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        
+        <script>
+            const contactForm = document.querySelector('#contact-form');
+            const formAlert = document.querySelector('#form-alert');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(event) {
+                    event.preventDefault();
+                    formAlert.innerHTML = `
+                        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                            <strong>Obrigado!</strong> Sua mensagem foi enviada com sucesso.
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+                    `;
+                    contactForm.reset();
+                });
+            }
+        </script>
+
+        <script>
+            const music = document.getElementById('background-music');
+            const musicToggle = document.getElementById('music-toggle');
+            const playIcon = document.getElementById('play-icon');
+            const pauseIcon = document.getElementById('pause-icon');
+            
+            if (music) {
+                music.volume = 0.2; // Volume baixo
+            }
+
+            if (musicToggle) {
+                musicToggle.addEventListener('click', () => {
+                    // Verifica se a música está pausada
+                    if (music.paused) {
+                        // Tenta tocar a música
+                        const playPromise = music.play();
+                        if (playPromise !== undefined) {
+                            playPromise.then(() => {
+                                // Deu certo, a música está tocando!
+                                playIcon.classList.add('d-none');
+                                pauseIcon.classList.remove('d-none');
+                            }).catch(error => {
+                                // O navegador bloqueou a reprodução. O console mostrará o erro.
+                                console.error("O navegador impediu a reprodução automática:", error);
+                            });
+                        }
+                    } else {
+                        // Se não estava pausada, pausa a música
+                        music.pause();
+                        playIcon.classList.remove('d-none');
+                        pauseIcon.classList.add('d-none');
+                    }
+                });
+            }
+        </script>
+        
+    </body>
+</html>
